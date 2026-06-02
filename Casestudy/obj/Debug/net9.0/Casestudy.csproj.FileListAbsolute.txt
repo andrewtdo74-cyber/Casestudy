@@ -1,0 +1,14 @@
+E:\Casestudy\Casestudy\Casestudy\bin\Debug\net9.0\Casestudy.exe
+E:\Casestudy\Casestudy\Casestudy\bin\Debug\net9.0\Casestudy.deps.json
+E:\Casestudy\Casestudy\Casestudy\bin\Debug\net9.0\Casestudy.runtimeconfig.json
+E:\Casestudy\Casestudy\Casestudy\bin\Debug\net9.0\Casestudy.dll
+E:\Casestudy\Casestudy\Casestudy\bin\Debug\net9.0\Casestudy.pdb
+E:\Casestudy\Casestudy\Casestudy\obj\Debug\net9.0\Casestudy.GeneratedMSBuildEditorConfig.editorconfig
+E:\Casestudy\Casestudy\Casestudy\obj\Debug\net9.0\Casestudy.AssemblyInfoInputs.cache
+E:\Casestudy\Casestudy\Casestudy\obj\Debug\net9.0\Casestudy.AssemblyInfo.cs
+E:\Casestudy\Casestudy\Casestudy\obj\Debug\net9.0\Casestudy.csproj.CoreCompileInputs.cache
+E:\Casestudy\Casestudy\Casestudy\obj\Debug\net9.0\Casestudy.dll
+E:\Casestudy\Casestudy\Casestudy\obj\Debug\net9.0\refint\Casestudy.dll
+E:\Casestudy\Casestudy\Casestudy\obj\Debug\net9.0\Casestudy.pdb
+E:\Casestudy\Casestudy\Casestudy\obj\Debug\net9.0\Casestudy.genruntimeconfig.cache
+E:\Casestudy\Casestudy\Casestudy\obj\Debug\net9.0\ref\Casestudy.dll
